@@ -1,0 +1,38 @@
+# Secrets and local configuration
+backend/.env
+.env
+.env.*
+!.env.example
+
+# Research data and generated exports
+backend/data/
+data/
+history/
+research-notes/
+muca references/
+test/
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.log
+
+# Python
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/*.tsbuildinfo
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
